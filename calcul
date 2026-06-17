@@ -1,0 +1,17 @@
+a=int(input("a="))
+b=int(input("b="))
+o=input("o=")
+if o =="+" or o =="*" or o =="-" or o =="/":
+    if o=="+":
+        print(a,"+",b,"=",a+b)
+    elif o=="-":
+        print(a,"-",b,"=",a-b)   
+    elif o=="*":
+        print(a,"*",b,"=",a*b)
+    else:
+        if b!=0: 
+          print(a,"/",b,"=",a/b)  
+        else:
+            print("Error")
+else:
+    print ("enter a valid operation")                
